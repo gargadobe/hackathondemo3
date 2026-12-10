@@ -32,3 +32,13 @@ npm run lint
 1. Install the [AEM CLI](https://github.com/adobe/helix-cli): `npm install -g @adobe/aem-cli`
 1. Start AEM Proxy: `aem up` (opens your browser at `http://localhost:3000`)
 1. Open the `hackathondemo3` directory in your favorite IDE and start coding :)
+
+## Forms intro block
+
+Use `forms-intro` for a two-cell introduction: page heading and paragraphs in the
+first cell, optional section navigation in the second. Link navigation items to
+explicit heading IDs on the same page. Cells stack on narrow layouts; omitted
+or additional cells retain their content. Styles are scoped to this block.
+
+Local block code must be deployed separately before uploaded content can use it
+on EDS preview or live URLs. This project has no build step.
